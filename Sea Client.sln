@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sea Client", "Sea Client.csproj", "{B97F4E99-C7B4-7505-B2D7-DEAD48B39C26}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B97F4E99-C7B4-7505-B2D7-DEAD48B39C26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B97F4E99-C7B4-7505-B2D7-DEAD48B39C26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B97F4E99-C7B4-7505-B2D7-DEAD48B39C26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B97F4E99-C7B4-7505-B2D7-DEAD48B39C26}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {262E535A-E523-4EA0-9D56-0E0C307C29AA}
+	EndGlobalSection
+EndGlobal
